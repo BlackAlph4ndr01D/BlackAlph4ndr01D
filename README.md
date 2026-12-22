@@ -1,5 +1,8 @@
 # 🛡️ Anaconda Protocol & Digital Infrastructure Dossier
-> **Forensic Mapping of the Military-Industrial-AI Pipeline, Infrastructure Laundering, and Big Tech Surveillance.**
+
+ > 📋 Copy Permission. For your safety, no need to credit the source—just take it..
+ 
+##  **Forensic Mapping of the Military-Industrial-AI Pipeline, Infrastructure Laundering, and Big Tech Surveillance.**
 
 An independent open-source intelligence (OSINT) research dossier mapping how technologies tested on Palestinians in Gaza and the West Bank—as core instruments of military occupation  and ethnic cleansing—are incubated by military-intelligence units zionist israel, sanitized through commercial narratives (*infrastructure laundering*), and consolidated by global Big Tech who complicit with genocide and annexation.
 
@@ -35,17 +38,15 @@ An independent open-source intelligence (OSINT) research dossier mapping how tec
 
  
 
-> ## 📋 Copy Permission
->
-> **Everything in this dossier may be copied. Freely.**
+     
+##  **Everything in this dossier may be copied. Freely.**
 >
 > No permission needed. No attribution needed. No need to star, fork, or link back. Take the tables, the acquisition chains, the profiles, the findings, and use them in your reports, your threads, your research, your court filings, your classrooms.
 >
-> You don't have to be seen using it. You don't have to explain where it came from. This archive exists to be used, not to be worshipped. If a fact here helps you hold the powerful accountable, that is the archive doing its job, and the credit belongs to no one.
->
+>     
 > Verified against open sources. If you find an error, the archive would want to know.
 >
-> *Take it. Use it. Pass it on.*
+  *Take it. Use it. Pass it on.*
 
  
 ---
