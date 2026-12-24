@@ -1,8 +1,8 @@
 # 🛡️ Anaconda Protocol & Digital Infrastructure Dossier
 
- > 📋 Copy Permission. For your safety, no need to credit the source—just take it..
- 
-##  **Forensic Mapping of the Military-Industrial-AI Pipeline, Infrastructure Laundering, and Big Tech Surveillance.**
+###   _📋 Copy Permission. For your safety, no need to credit the source—just take it.._ 
+ ---
+ #  **Forensic Mapping of the Military-Industrial-AI Pipeline, Infrastructure Laundering, and Big Tech Surveillance.**
 
 An independent open-source intelligence (OSINT) research dossier mapping how technologies tested on Palestinians in Gaza and the West Bank—as core instruments of military occupation  and ethnic cleansing—are incubated by military-intelligence units zionist israel, sanitized through commercial narratives (*infrastructure laundering*), and consolidated by global Big Tech who complicit with genocide and annexation.
 
